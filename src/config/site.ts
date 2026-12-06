@@ -26,8 +26,8 @@ export const footerNav = [
 ];
 
 export const socialLinks = [
-  { label: "Instagram", href: "https://instagram.com/", icon: "instagram" as const },
-  { label: "X", href: "https://x.com/", icon: "x" as const },
+  { label: "Instagram", href: "https://instagram.com/lumagroupuk", icon: "instagram" as const },
+ /* { label: "X", href: "https://x.com/", icon: "x" as const },
   { label: "TikTok", href: "https://tiktok.com/", icon: "tiktok" as const },
-  { label: "YouTube", href: "https://youtube.com/", icon: "youtube" as const },
+  { label: "YouTube", href: "https://youtube.com/", icon: "youtube" as const }, */
 ];
